@@ -22,7 +22,7 @@ const anotherid = Symbol("123") //  the both values are passed here is same stri
 
 //Bigint
 
-const bignumber = 234567890123n
+const bignumber = 234567890123n // to store such a big number js uses bigint
 //console.log(typeof bignumber); //bigint
 
 
